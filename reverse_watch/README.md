@@ -1,3 +1,19 @@
+# About App
+
+It is a real-time reverse countdown timer built in React that calculates remaining time using the system clock instead of relying on interval-based state updates. 
+
+The Reverse Watch is a React-based countdown timer that works using real system time. Instead of simply decrementing a counter, the app calculates the remaining time by comparing the current system time with a target end time, ensuring high accuracy even if the browser tab is inactive or the system is under load.
+
+The app allows users to:
+
+Initiate a countdown (e.g., 1 hour from the current time)
+
+Stop the timer at any point
+
+Resume the countdown from where it was stopped
+
+The remaining time is displayed in HH:MM:SS format, and the UI is styled using Tailwind CSS with visual indicators for active buttons. Internally, useRef is used to store the interval ID and target time to prevent unnecessary re-renders, while useState manages UI updates.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
